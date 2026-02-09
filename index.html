@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Happy Rose Day ❤️</title>
+    <title>Happy Chocolate Day 🍫❤️</title>
 
     <style>
         body {
@@ -12,7 +12,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            background: linear-gradient(135deg, #ff4e50, #f9d423);
+            background: linear-gradient(135deg, #5a2d0c, #d2691e);
             font-family: 'Segoe UI', sans-serif;
         }
 
@@ -21,13 +21,13 @@
             padding: 35px;
             border-radius: 20px;
             text-align: center;
-            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
-            animation: zoomIn 1.5s ease;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+            animation: fadeIn 1.5s ease;
             z-index: 2;
         }
 
         h1 {
-            color: #e6005c;
+            color: #7b3f00;
             font-size: 36px;
             animation: glow 2s infinite alternate;
         }
@@ -44,24 +44,33 @@
             margin-top: 15px;
         }
 
-        @keyframes zoomIn {
-            from { transform: scale(0); }
-            to { transform: scale(1); }
+        @keyframes fadeIn {
+            from {
+                transform: scale(0.7);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
         }
 
         @keyframes glow {
-            from { text-shadow: 0 0 10px #ff99cc; }
-            to { text-shadow: 0 0 20px #ff3366; }
+            from {
+                text-shadow: 0 0 10px #d2691e;
+            }
+            to {
+                text-shadow: 0 0 25px #8b4513;
+            }
         }
 
-        /* Floating hearts */
-        .heart {
+        /* Floating chocolates */
+        .choco {
             position: absolute;
-            bottom: -20px;
-            color: #ff3366;
-            font-size: 24px;
+            bottom: -30px;
+            font-size: 26px;
             animation: floatUp 6s linear infinite;
-            opacity: 0.7;
+            opacity: 0.8;
         }
 
         @keyframes floatUp {
@@ -80,22 +89,22 @@
 <body>
 
     <div class="card">
-        <h1>🌹 Happy Rose Day ❤️</h1>
-        <img src="https://images.unsplash.com/photo-1518893494013-481c1d8ed3fd" alt="Rose">
-        <p>Every rose reminds me of you 💕</p>
+        <h1>🍫 Happy Chocolate Day ICHAAAAAAAAAAAA❤️</h1>
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c" alt="Chocolate">
+        <p>Life is sweeter with you and chocolate 🍫💖</p>
     </div>
 
-    <!-- Floating Hearts -->
     <script>
         for (let i = 0; i < 20; i++) {
-            let heart = document.createElement("div");
-            heart.className = "heart";
-            heart.innerHTML = "❤️";
-            heart.style.left = Math.random() * 100 + "vw";
-            heart.style.animationDuration = (3 + Math.random() * 3) + "s";
-            document.body.appendChild(heart);
+            let choco = document.createElement("div");
+            choco.className = "choco";
+            choco.innerHTML = "🍫";
+            choco.style.left = Math.random() * 100 + "vw";
+            choco.style.animationDuration = (3 + Math.random() * 3) + "s";
+            document.body.appendChild(choco);
         }
     </script>
 
 </body>
 </html>
+
